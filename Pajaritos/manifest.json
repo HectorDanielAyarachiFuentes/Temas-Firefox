@@ -1,0 +1,47 @@
+{
+  "manifest_version": 2,
+  "version": "1.0",
+  "name": "Lindos Pájaros",
+  "description": "Un tema con hermosos pájaros para Firefox.",
+  "author": "Ramoncito",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "lindos-pajaros@tema"
+    }
+  },
+  "theme": {
+    "images": {
+      "theme_frame": "vacio.svg",
+      "additional_backgrounds": [
+        "pajaro-amarillo-v3.svg",
+        "pajaro-rojo-v3.svg",
+        "pajaro-violeta-v3.svg",
+        "pajaro-loco-v3.svg"
+      ]
+    },
+    "properties": {
+      "additional_backgrounds_alignment": [
+        "left top",
+        "left top",
+        "left top",
+        "left top"
+      ],
+      "additional_backgrounds_tiling": [
+        "no-repeat",
+        "no-repeat",
+        "no-repeat",
+        "no-repeat"
+      ]
+    },
+    "colors": {
+      "frame": "#E8F0F8",
+      "tab_background_text": "#1c1c1e",
+      "toolbar": "#ffffff",
+      "toolbar_text": "#1c1c1e",
+      "bookmark_text": "#1c1c1e",
+      "toolbar_field": "rgba(0, 0, 0, 0.05)",
+      "toolbar_field_text": "#1c1c1e",
+      "tab_line": "#4A90E2"
+    }
+  }
+}
