@@ -14,7 +14,8 @@
   #path428, #path426, #path226, #path228 {
     transform-box: fill-box;
     transform-origin: center top;
-    animation: flap 0.3s infinite ease-in-out;
+    animation: flap 0.36s infinite ease-in-out;
+    animation-delay: -0.17s;
   }
   #path308 {
     transform-box: fill-box;
