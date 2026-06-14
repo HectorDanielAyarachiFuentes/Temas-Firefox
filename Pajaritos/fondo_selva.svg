@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 200" width="100%" height="200" preserveAspectRatio="xMinYMin slice">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EBF2EB" />
+      <stop offset="50%" stop-color="#DCEAD8" />
+      <stop offset="100%" stop-color="#EBF2EB" />
+    </linearGradient>
+    <g id="leaf1"><path d="M0,0 C20,20 40,60 20,100 C-10,120 -30,80 -20,40 C-15,20 -10,10 0,0 Z" /></g>
+    <g id="leaf2"><path d="M0,0 C15,10 30,40 15,70 C-5,85 -20,55 -15,25 C-10,10 -5,5 0,0 Z" /></g>
+    <g id="leaf3"><path d="M0,0 C30,30 60,90 30,150 C-15,180 -45,120 -30,60 C-20,30 -15,15 0,0 Z" /></g>
+  </defs>
+  <rect width="3000" height="200" fill="url(#bg)" />
+  <path d="M0,0 Q-10,15 5,30" fill="none" stroke="#75A375" stroke-width="2" opacity="0.5565415025541447" />
+  <use href="#leaf2" fill="#7DAE7D" opacity="0.478326999907371" transform="translate(-13, 52) scale(0.3119191522693639) rotate(30)" />
+  <path d="M60,0 Q50,34 65,69" fill="none" stroke="#75A375" stroke-width="1" opacity="0.4064704159009796" />
+  <use href="#leaf2" fill="#568256" opacity="0.6156901420902655" transform="translate(63, 74) scale(0.24997186768385657) rotate(-28)" />
+  <use href="#leaf2" fill="#A1D6A1" opacity="0.6936395362556971" transform="translate(110, -17) scale(0.20806101031783772) rotate(50)" />
+  <use href="#leaf1" fill="#8FB98F" opacity="0.6312503015550432" transform="translate(137, 33) scale(0.48207155092932286) rotate(-39)" />
+  <use href="#leaf1" fill="#7DAE7D" opacity="0.6880511042258088" transform="translate(191, 33) scale(0.4209746644832247) rotate(-21)" />
+  <path d="M240,0 Q230,44 245,88" fill="none" stroke="#75A375" stroke-width="2" opacity="0.5421373599177248" />
+  <use href="#leaf2" fill="#5C8A5C" opacity="0.6009129520933963" transform="translate(217, 91) scale(0.42115765691228035) rotate(62)" />
+  <use href="#leaf1" fill="#8FB98F" opacity="0.6949877959442533" transform="translate(303, 97) scale(0.4939333219024649) rotate(-3)" />
+  <use href="#leaf1" fill="#5C8A5C" opacity="0.4470942490980321" transform="translate(323, -19) scale(0.3049181987474969) rotate(7)" />
+  <use href="#leaf2" fill="#6B966B" opacity="0.6366486616694387" transform="translate(333, 71) scale(0.31643013356910105) rotate(-35)" />
+  <path d="M420,0 Q410,26 425,53" fill="none" stroke="#75A375" stroke-width="1" opacity="0.5036118518841044" />
+  <use href="#leaf1" fill="#8FB98F" opacity="0.6315963646995031" transform="translate(420, 59) scale(0.3878311846221777) rotate(3)" />
+  <path d="M480,0 Q470,44 485,89" fill="none" stroke="#75A375" stroke-width="1" opacity="0.40928612746787746" />
+  <use href="#leaf1" fill="#74A674" opacity="0.46919275865685695" transform="translate(485, -1) scale(0.2494855133276543) rotate(5)" />
+  <use href="#leaf1" fill="#568256" opacity="0.40095548925776253" transform="translate(519, 48) scale(0.40871608556061645) rotate(-43)" />
+  <use href="#leaf1" fill="#6B966B" opacity="0.4198349441374539" transform="translate(541, 93) scale(0.2792836051549774) rotate(23)" />
+  <path d="M600,0 Q590,29 605,59" fill="none" stroke="#75A375" stroke-width="2" opacity="0.35458127314582716" />
+  <use href="#leaf2" fill="#7DAE7D" opacity="0.571493065386865" transform="translate(571, 27) scale(0.3184325415891088) rotate(-35)" />
+  <path d="M660,0 Q650,43 665,87" fill="none" stroke="#75A375" stroke-width="1" opacity="0.5880540857015193" />
+  <use href="#leaf1" fill="#74A674" opacity="0.5863937599314039" transform="translate(650, -5) scale(0.42306945814579233) rotate(80)" />
+  <use href="#leaf1" fill="#568256" opacity="0.5703592031277088" transform="translate(642, 75) scale(0.46818833775797547) rotate(4)" />
+  <use href="#leaf2" fill="#8FB98F" opacity="0.5607705591038903" transform="translate(706, 79) scale(0.30918808609075016) rotate(52)" />
+  <use href="#leaf3" fill="#8FB98F" opacity="0.6057704240873872" transform="translate(759, 27) scale(0.2824790084650475) rotate(33)" />
+  <path d="M840,0 Q830,29 845,58" fill="none" stroke="#75A375" stroke-width="2" opacity="0.39355460719143087" />
+  <use href="#leaf2" fill="#74A674" opacity="0.4408210171483279" transform="translate(840, -14) scale(0.20880580221035003) rotate(8)" />
+  <use href="#leaf3" fill="#6B966B" opacity="0.6616429385273548" transform="translate(810, 66) scale(0.20918149674920927) rotate(74)" />
+  <path d="M900,0 Q890,30 905,61" fill="none" stroke="#75A375" stroke-width="1" opacity="0.38178696412398616" />
+  <use href="#leaf3" fill="#A1D6A1" opacity="0.5850555180777088" transform="translate(927, 18) scale(0.4538875014817974) rotate(-61)" />
+  <use href="#leaf1" fill="#6B966B" opacity="0.46967384442575066" transform="translate(956, 4) scale(0.24285338256706945) rotate(-2)" />
+  <path d="M1020,0 Q1010,15 1025,30" fill="none" stroke="#75A375" stroke-width="1" opacity="0.3340999736302496" />
+  <use href="#leaf2" fill="#A1D6A1" opacity="0.42988481406413936" transform="translate(1040, 23) scale(0.4599450641292605) rotate(-19)" />
+  <use href="#leaf3" fill="#A1D6A1" opacity="0.411403867281108" transform="translate(1066, 52) scale(0.24751579756526743) rotate(-8)" />
+  <path d="M1140,0 Q1130,18 1145,36" fill="none" stroke="#75A375" stroke-width="1" opacity="0.46484229751870143" />
+  <use href="#leaf3" fill="#7DAE7D" opacity="0.576424420839216" transform="translate(1143, -19) scale(0.376532133366807) rotate(3)" />
+  <use href="#leaf1" fill="#74A674" opacity="0.5115254074243218" transform="translate(1160, 95) scale(0.32437590384397086) rotate(-74)" />
+  <use href="#leaf3" fill="#8FB98F" opacity="0.41372170594113894" transform="translate(1192, 66) scale(0.2957712534149885) rotate(32)" />
+  <use href="#leaf2" fill="#7DAE7D" opacity="0.41701564692763776" transform="translate(1190, 29) scale(0.3139153292001102) rotate(79)" />
+  <use href="#leaf1" fill="#8FB98F" opacity="0.6505002421509263" transform="translate(1236, 58) scale(0.48202254113081433) rotate(-1)" />
+  <path d="M1320,0 Q1310,29 1325,59" fill="none" stroke="#75A375" stroke-width="2" opacity="0.44072911230971923" />
+  <use href="#leaf1" fill="#A1D6A1" opacity="0.5149602061244943" transform="translate(1304, 95) scale(0.4235438260091262) rotate(-39)" />
+  <use href="#leaf3" fill="#74A674" opacity="0.5661081975125717" transform="translate(1324, 10) scale(0.4771561067858772) rotate(-27)" />
+  <path d="M1380,0 Q1370,35 1385,70" fill="none" stroke="#75A375" stroke-width="1" opacity="0.34781724141410475" />
+  <use href="#leaf1" fill="#5C8A5C" opacity="0.5681741985853906" transform="translate(1404, 77) scale(0.22196379330225327) rotate(-63)" />
+  <use href="#leaf2" fill="#5C8A5C" opacity="0.4675974216260098" transform="translate(1357, -8) scale(0.26407715971898404) rotate(-9)" />
+  <use href="#leaf3" fill="#5C8A5C" opacity="0.43253407668649835" transform="translate(1452, 31) scale(0.39520299460873365) rotate(49)" />
+  <use href="#leaf3" fill="#A1D6A1" opacity="0.6054729642326047" transform="translate(1411, 45) scale(0.27164995536140457) rotate(46)" />
+  <path d="M1500,0 Q1490,18 1505,37" fill="none" stroke="#75A375" stroke-width="2" opacity="0.3747663939987447" />
+  <use href="#leaf1" fill="#7DAE7D" opacity="0.6909366993322906" transform="translate(1497, 52) scale(0.26538930698178687) rotate(77)" />
+  <use href="#leaf3" fill="#7DAE7D" opacity="0.6196514555525088" transform="translate(1494, 13) scale(0.3887340329712611) rotate(52)" />
+  <use href="#leaf3" fill="#5C8A5C" opacity="0.4084371784190609" transform="translate(1587, 22) scale(0.437111444679508) rotate(-3)" />
+  <use href="#leaf1" fill="#568256" opacity="0.42768425253040565" transform="translate(1555, 26) scale(0.4958057945603742) rotate(-22)" />
+  <path d="M1620,0 Q1610,23 1625,46" fill="none" stroke="#75A375" stroke-width="1" opacity="0.30496455688327934" />
+  <use href="#leaf1" fill="#9ACD9A" opacity="0.4630343111501658" transform="translate(1611, 7) scale(0.3530605374704669) rotate(-73)" />
+  <use href="#leaf3" fill="#74A674" opacity="0.5506220674867995" transform="translate(1700, 62) scale(0.37123731872991417) rotate(-9)" />
+  <use href="#leaf3" fill="#74A674" opacity="0.6750501177808514" transform="translate(1684, -11) scale(0.49139146771201664) rotate(43)" />
+  <use href="#leaf1" fill="#6B966B" opacity="0.6663759918795296" transform="translate(1713, 70) scale(0.2799072302806718) rotate(0)" />
+  <use href="#leaf2" fill="#6B966B" opacity="0.6218410874103757" transform="translate(1756, 30) scale(0.49440749225711955) rotate(-49)" />
+  <use href="#leaf1" fill="#8FB98F" opacity="0.6739960576842214" transform="translate(1818, 38) scale(0.3067858826222828) rotate(-11)" />
+  <use href="#leaf3" fill="#A1D6A1" opacity="0.47358509158500206" transform="translate(1850, 60) scale(0.3289721273762223) rotate(10)" />
+  <use href="#leaf2" fill="#8FB98F" opacity="0.5493460173989508" transform="translate(1868, 90) scale(0.3040696889265687) rotate(20)" />
+  <path d="M1920,0 Q1910,39 1925,78" fill="none" stroke="#75A375" stroke-width="2" opacity="0.5591360062881728" />
+  <use href="#leaf1" fill="#74A674" opacity="0.5398817414531647" transform="translate(1940, 50) scale(0.33542717551870593) rotate(-78)" />
+  <use href="#leaf2" fill="#74A674" opacity="0.5020170185526941" transform="translate(1913, 9) scale(0.26762828517714304) rotate(50)" />
+  <use href="#leaf2" fill="#6B966B" opacity="0.41388516968628447" transform="translate(2006, 33) scale(0.24498229291822093) rotate(56)" />
+  <path d="M2040,0 Q2030,36 2045,73" fill="none" stroke="#75A375" stroke-width="1" opacity="0.5342631236917998" />
+  <use href="#leaf1" fill="#5C8A5C" opacity="0.4782501703224984" transform="translate(2033, -12) scale(0.2003439577571612) rotate(6)" />
+  <use href="#leaf3" fill="#9ACD9A" opacity="0.40642719100642466" transform="translate(2130, 58) scale(0.30401307116819654) rotate(20)" />
+  <use href="#leaf2" fill="#74A674" opacity="0.47653419695668003" transform="translate(2077, 55) scale(0.3925148777265677) rotate(-20)" />
+  <use href="#leaf3" fill="#7DAE7D" opacity="0.6103622047635171" transform="translate(2173, -13) scale(0.24228510676583065) rotate(-30)" />
+  <use href="#leaf2" fill="#A1D6A1" opacity="0.6378597052569672" transform="translate(2143, 89) scale(0.2141486326149174) rotate(-44)" />
+  <use href="#leaf1" fill="#8FB98F" opacity="0.5273123150606976" transform="translate(2241, 85) scale(0.21073527368296616) rotate(16)" />
+  <path d="M2280,0 Q2270,20 2285,41" fill="none" stroke="#75A375" stroke-width="1" opacity="0.5018400047198555" />
+  <use href="#leaf1" fill="#A1D6A1" opacity="0.40672835947243513" transform="translate(2281, 84) scale(0.42433368803904153) rotate(-41)" />
+  <path d="M2340,0 Q2330,26 2345,52" fill="none" stroke="#75A375" stroke-width="1" opacity="0.5799390689153658" />
+  <use href="#leaf1" fill="#568256" opacity="0.49946816823445594" transform="translate(2323, 17) scale(0.2994626769552409) rotate(-62)" />
+  <use href="#leaf3" fill="#7DAE7D" opacity="0.5153950177683144" transform="translate(2326, 40) scale(0.3672593594692666) rotate(-47)" />
+  <path d="M2400,0 Q2390,43 2405,86" fill="none" stroke="#75A375" stroke-width="2" opacity="0.3409025157325101" />
+  <use href="#leaf3" fill="#9ACD9A" opacity="0.48694380678806204" transform="translate(2405, 74) scale(0.4810711183211038) rotate(-15)" />
+  <use href="#leaf3" fill="#5C8A5C" opacity="0.5920959395302557" transform="translate(2475, 31) scale(0.31301519893296353) rotate(-53)" />
+  <use href="#leaf3" fill="#7DAE7D" opacity="0.43272007285828085" transform="translate(2440, 39) scale(0.2225022174319527) rotate(70)" />
+  <use href="#leaf1" fill="#74A674" opacity="0.4774306899732541" transform="translate(2538, 72) scale(0.3909333887422115) rotate(23)" />
+  <use href="#leaf3" fill="#7DAE7D" opacity="0.4441874785984999" transform="translate(2601, 97) scale(0.3911224441928487) rotate(29)" />
+  <use href="#leaf3" fill="#85AD85" opacity="0.6357973313257166" transform="translate(2652, 20) scale(0.3674647367620631) rotate(70)" />
+  <use href="#leaf2" fill="#85AD85" opacity="0.6972613396610488" transform="translate(2689, -20) scale(0.3352716961915795) rotate(44)" />
+  <use href="#leaf1" fill="#8FB98F" opacity="0.4569005809708473" transform="translate(2700, 40) scale(0.3050809387295854) rotate(49)" />
+  <use href="#leaf3" fill="#568256" opacity="0.4526090368075579" transform="translate(2787, 81) scale(0.2625957984717917) rotate(-47)" />
+  <use href="#leaf1" fill="#9ACD9A" opacity="0.48957524215463377" transform="translate(2798, -19) scale(0.23660941234763583) rotate(56)" />
+  <path d="M2880,0 Q2870,15 2885,30" fill="none" stroke="#75A375" stroke-width="2" opacity="0.48251710739281145" />
+  <use href="#leaf1" fill="#8FB98F" opacity="0.4299367837066874" transform="translate(2871, 61) scale(0.20391522641604953) rotate(25)" />
+  <path d="M2940,0 Q2930,17 2945,34" fill="none" stroke="#75A375" stroke-width="1" opacity="0.4150795071243219" />
+  <use href="#leaf2" fill="#7DAE7D" opacity="0.5125845540748892" transform="translate(2938, 21) scale(0.39008419624621016) rotate(54)" />
+  <use href="#leaf3" fill="#8FB98F" opacity="0.9" transform="translate(215, 11) scale(0.7804309589234881) rotate(-1)" />
+  <use href="#leaf2" fill="#8FB98F" opacity="0.9" transform="translate(419, 1) scale(0.6433959988633857) rotate(-3)" />
+  <use href="#leaf3" fill="#8FB98F" opacity="0.9" transform="translate(963, -7) scale(0.5970298297385933) rotate(21)" />
+  <use href="#leaf2" fill="#5C8A5C" opacity="0.9" transform="translate(1614, -10) scale(0.5512490824940365) rotate(-21)" />
+  <use href="#leaf3" fill="#8FB98F" opacity="0.9" transform="translate(1784, 13) scale(0.5038467977670988) rotate(25)" />
+  <use href="#leaf3" fill="#6B966B" opacity="0.9" transform="translate(2232, 2) scale(0.7759077133418968) rotate(-44)" />
+  <use href="#leaf3" fill="#5C8A5C" opacity="0.9" transform="translate(2572, 1) scale(0.5922643194397784) rotate(-44)" />
+</svg>

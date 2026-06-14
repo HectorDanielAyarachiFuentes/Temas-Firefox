@@ -17,7 +17,8 @@
         "pajaro-rojo-v3.svg",
         "pajaro-violeta-v3.svg",
         "pajaro-loco-v3.svg",
-        "pajarote.svg"
+        "pajarote.svg",
+        "fondo_selva.svg"
       ]
     },
     "properties": {
@@ -26,9 +27,11 @@
         "left top",
         "left top",
         "left top",
-        "right top"
+        "right top",
+        "left top"
       ],
       "additional_backgrounds_tiling": [
+        "no-repeat",
         "no-repeat",
         "no-repeat",
         "no-repeat",
@@ -37,14 +40,14 @@
       ]
     },
     "colors": {
-      "frame": "#E8F0F8",
+      "frame": "#E4EDE4",
       "tab_background_text": "#1c1c1e",
       "toolbar": "rgba(255, 255, 255, 0.4)",
       "toolbar_text": "#1c1c1e",
       "bookmark_text": "#1c1c1e",
       "toolbar_field": "rgba(0, 0, 0, 0.05)",
       "toolbar_field_text": "#1c1c1e",
-      "tab_line": "#4A90E2"
+      "tab_line": "#4A7A4A"
     }
   }
 }
