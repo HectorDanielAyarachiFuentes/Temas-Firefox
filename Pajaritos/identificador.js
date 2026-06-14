@@ -6,8 +6,11 @@ function loadBird(filename) {
     fetch(filename)
         .then(response => response.text())
         .then(svgText => {
-            container.innerHTML = svgText;
-            const svg = container.querySelector('svg');
+            const parser = new DOMParser();
+            const doc = parser.parseFromString(svgText, "image/svg+xml");
+            const svg = doc.documentElement;
+            container.replaceChildren(svg);
+            
             // Adjust SVG for better viewing
             svg.style.width = '100%';
             svg.style.height = 'auto';
@@ -19,7 +22,7 @@ function loadBird(filename) {
                     let color = path.style.fill;
                     if (!color && path.getAttribute('fill')) color = path.getAttribute('fill');
                     
-                    info.innerHTML = `Seleccionado -> <strong>ID:</strong> ${id} | <strong>Color:</strong> ${color}`;
+                    info.textContent = `Seleccionado -> ID: ${id} | Color: ${color}`;
                     
                     // Highlight clicked path temporarily
                     const oldFill = path.style.fill;
@@ -31,7 +34,7 @@ function loadBird(filename) {
             });
         })
         .catch(err => {
-            info.innerHTML = `Error cargando ${filename}`;
+            info.textContent = `Error cargando ${filename}`;
             console.error(err);
         });
 }
