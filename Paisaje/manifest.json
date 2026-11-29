@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "version": "1.1",
+  "version": "1.2",
   "name": "Wall-E y la Tierra",
   "description": "Tema de Wall-E mirando a la Tierra, con el Sol, la Luna y un cielo estrellado animado.",
   "browser_specific_settings": {
@@ -24,8 +24,8 @@
       "additional_backgrounds_alignment": [
         "right top",
         "right top",
-        "center top",
-        "center top",
+        "left top",
+        "left top",
         "left top",
         "center top"
       ],
