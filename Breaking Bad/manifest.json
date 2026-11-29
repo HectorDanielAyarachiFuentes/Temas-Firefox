@@ -1,6 +1,6 @@
 {
   "manifest_version": 2,
-  "version": "1.0",
+  "version": "1.2",
   "name": "Breaking Bad Theme",
   "description": "A tribute to one of the best series in the world. Theme based on the original logo.",
   "author": "Hector Daniel Ayarachi Fuentes",
@@ -12,34 +12,63 @@
   "theme": {
     "images": {
       "theme_frame": "empty.svg",
-      "additional_backgrounds": [ "bb_animado.svg" ]
+      "additional_backgrounds": [
+        "logo.svg",
+        "particulas.svg",
+        "fondo.svg"
+      ]
     },
     "properties": {
-      "additional_backgrounds_alignment": [ "center" ],
-      "additional_backgrounds_tiling": [ "no-repeat" ]
+      "additional_backgrounds_alignment": [
+        "center",
+        "center",
+        "center"
+      ],
+      "additional_backgrounds_tiling": [
+        "no-repeat",
+        "no-repeat",
+        "no-repeat"
+      ]
     },
     "colors": {
       "frame": "#111c09",
-      "tab_background_text": "#a1a1a6",
+      "frame_inactive": "#0a1105",
+      "tab_background_text": "#a7b5aa",
       "toolbar": "transparent",
+      "toolbar_text": "#e5f0e7",
       "bookmark_text": "#e5e5ea",
-      "toolbar_field": "rgba(0, 0, 0, 0.25)",
+      "toolbar_field": "rgba(0, 0, 0, 0.32)",
       "toolbar_field_text": "#ffffff",
-      "toolbar_field_border": "rgba(92, 190, 115, 0.2)",
-      "toolbar_field_focus": "rgba(19, 32, 11, 0.7)",
+      "toolbar_field_border": "rgba(92, 190, 115, 0.28)",
+      "toolbar_field_focus": "rgba(15, 28, 9, 0.82)",
       "toolbar_field_text_focus": "#ffffff",
       "toolbar_field_border_focus": "#5cbe73",
+      "toolbar_field_highlight": "rgba(92, 190, 115, 0.35)",
+      "toolbar_field_highlight_text": "#ffffff",
       "tab_line": "#5cbe73",
-      "tab_selected": "transparent",
+      "tab_loading": "#a7f2f9",
+      "tab_selected": "rgba(92, 190, 115, 0.14)",
       "tab_text": "#ffffff",
       "tab_background_separator": "rgba(92, 190, 115, 0.3)",
       "toolbar_top_separator": "transparent",
-      "toolbar_bottom_separator": "rgba(92, 190, 115, 0.4)",
+      "toolbar_bottom_separator": "rgba(92, 190, 115, 0.45)",
+      "icons": "#dcf5e1",
+      "icons_attention": "#a7f2f9",
+      "button_background_hover": "rgba(92, 190, 115, 0.2)",
+      "button_background_active": "rgba(92, 190, 115, 0.35)",
       "popup": "#0f1a08",
       "popup_text": "#e5e5ea",
-      "popup_border": "rgba(92, 190, 115, 0.5)",
+      "popup_border": "rgba(92, 190, 115, 0.55)",
+      "popup_highlight": "rgba(92, 190, 115, 0.28)",
+      "popup_highlight_text": "#ffffff",
+      "sidebar": "#0d1707",
+      "sidebar_text": "#e5e5ea",
+      "sidebar_border": "rgba(92, 190, 115, 0.35)",
+      "sidebar_highlight": "rgba(92, 190, 115, 0.25)",
+      "sidebar_highlight_text": "#ffffff",
       "ntp_background": "#111c09",
-      "ntp_text": "#e5e5ea"
+      "ntp_text": "#e5e5ea",
+      "ntp_card_background": "#17260d"
     }
   }
 }

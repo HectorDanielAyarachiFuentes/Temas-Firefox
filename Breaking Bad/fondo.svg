@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 140" width="2400" height="140">
+  <defs>
+    <!-- Fondo base verde oscuro (extremos fundidos con #111c09 de manifest.json para monitores ultrawide) -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#111c09" />
+      <stop offset="18%" stop-color="#0d1e06" />
+      <stop offset="50%" stop-color="#152e09" />
+      <stop offset="82%" stop-color="#0d1e06" />
+      <stop offset="100%" stop-color="#111c09" />
+    </linearGradient>
+
+    <!-- Volutas de luz suaves (sin feGaussianBlur: el gradiente radial ya suaviza sin costo de GPU) -->
+    <radialGradient id="cloudGlowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38e8ff" stop-opacity="0.28" />
+      <stop offset="40%" stop-color="#0891b2" stop-opacity="0.12" />
+      <stop offset="75%" stop-color="#062228" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#061214" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="cloudGlowGreen" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5cbe73" stop-opacity="0.30" />
+      <stop offset="42%" stop-color="#1d5c25" stop-opacity="0.12" />
+      <stop offset="75%" stop-color="#0d2610" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#0a1205" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="centerAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5cbe73" stop-opacity="0.30" />
+      <stop offset="55%" stop-color="#1c4a14" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#0a1205" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- ==================== HUMO FRACTAL OPTIMIZADO (numOctaves=3, transicion eterna A->B->C->A) ==================== -->
+    <filter id="smokeA" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.007 0.015" numOctaves="3" seed="5" result="nA" />
+      <feColorMatrix type="matrix" values="
+        0   0 0 0  0.03
+        0   0 0 0  0.84
+        0   0 0 0  0.96
+        1.4 0 0 0 -0.56" in="nA" />
+    </filter>
+
+    <filter id="smokeB" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0085 0.013" numOctaves="3" seed="29" result="nB" />
+      <feColorMatrix type="matrix" values="
+        0   0 0 0  0.08
+        0   0 0 0  0.88
+        0   0 0 0  0.82
+        1.4 0 0 0 -0.56" in="nB" />
+    </filter>
+
+    <filter id="smokeC" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0065 0.017" numOctaves="3" seed="73" result="nC" />
+      <feColorMatrix type="matrix" values="
+        0   0 0 0  0.14
+        0   0 0 0  0.88
+        0   0 0 0  0.62
+        1.38 0 0 0 -0.56" in="nC" />
+    </filter>
+
+    <!-- Tiles de volutas (1200px) para flujo eterno unidireccional sin filtro blur -->
+    <g id="vaporTileCyan">
+      <ellipse cx="220" cy="68" rx="260" ry="62" fill="url(#cloudGlowCyan)" />
+      <ellipse cx="640" cy="82" rx="310" ry="66" fill="url(#cloudGlowCyan)" />
+      <ellipse cx="1020" cy="58" rx="280" ry="60" fill="url(#cloudGlowCyan)" />
+    </g>
+
+    <g id="vaporTileGreen">
+      <ellipse cx="340" cy="76" rx="290" ry="64" fill="url(#cloudGlowGreen)" />
+      <ellipse cx="880" cy="62" rx="320" ry="68" fill="url(#cloudGlowGreen)" />
+    </g>
+  </defs>
+
+  <!-- 1. Fondo base -->
+  <rect width="100%" height="100%" fill="url(#bgGrad)" />
+
+  <!-- 2. Volutas de vapor en flujo eterno unidireccional (cero blur, 60fps livianos) -->
+  <g>
+    <g>
+      <use href="#vaporTileCyan" x="-1200" />
+      <use href="#vaporTileCyan" x="0" />
+      <use href="#vaporTileCyan" x="1200" />
+      <use href="#vaporTileCyan" x="2400" />
+      <animateTransform attributeName="transform" type="translate"
+        from="0 0" to="1200 0" dur="24s" repeatCount="indefinite" />
+    </g>
+
+    <g opacity="0.85">
+      <use href="#vaporTileGreen" x="-1200" />
+      <use href="#vaporTileGreen" x="0" />
+      <use href="#vaporTileGreen" x="1200" />
+      <use href="#vaporTileGreen" x="2400" />
+      <animateTransform attributeName="transform" type="translate"
+        from="0 0" to="1200 0" dur="17s" repeatCount="indefinite" />
+    </g>
+  </g>
+
+  <!-- 3. Nube fractal en transicion eterna (A -> B -> C -> A, cero rebote) -->
+  <rect width="100%" height="100%" filter="url(#smokeA)" opacity="0">
+    <animate attributeName="opacity"
+      values="0; 0.86; 0.86; 0; 0"
+      keyTimes="0; 0.22; 0.44; 0.66; 1"
+      dur="18s" begin="0s" repeatCount="indefinite" />
+  </rect>
+
+  <rect width="100%" height="100%" filter="url(#smokeB)" opacity="0">
+    <animate attributeName="opacity"
+      values="0; 0.84; 0.84; 0; 0"
+      keyTimes="0; 0.22; 0.44; 0.66; 1"
+      dur="18s" begin="-6s" repeatCount="indefinite" />
+  </rect>
+
+  <rect width="100%" height="100%" filter="url(#smokeC)" opacity="0">
+    <animate attributeName="opacity"
+      values="0; 0.82; 0.82; 0; 0"
+      keyTimes="0; 0.22; 0.44; 0.66; 1"
+      dur="18s" begin="-12s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- 4. Aura verde centrada para respaldar el logo -->
+  <ellipse cx="1200" cy="70" rx="310" ry="62" fill="url(#centerAura)">
+    <animate attributeName="opacity" values="0.65;1;0.65" dur="5.5s" repeatCount="indefinite" />
+  </ellipse>
+</svg>
