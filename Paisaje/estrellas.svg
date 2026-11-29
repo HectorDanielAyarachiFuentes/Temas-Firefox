@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 140" width="2400" height="140">
+  <defs>
+    <!-- Fondo espacial profundo fundido con #161C29 en los bordes -->
+    <linearGradient id="spaceBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141B29" />
+      <stop offset="35%" stop-color="#192133" />
+      <stop offset="70%" stop-color="#161D2C" />
+      <stop offset="100%" stop-color="#121824" />
+    </linearGradient>
+
+    <!-- Nebulosas ultra sutiles (gradientes radiales puros, 0 costo de blur) -->
+    <radialGradient id="nebulaBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.13" />
+      <stop offset="55%" stop-color="#1e3a8a" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#141B29" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="nebulaWarm" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f49123" stop-opacity="0.09" />
+      <stop offset="55%" stop-color="#7c2d12" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#141B29" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="nebulaViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.10" />
+      <stop offset="55%" stop-color="#4c1d95" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#141B29" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Estela de estrella fugaz -->
+    <linearGradient id="shootGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="75%" stop-color="#cfe8ff" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .s1 { animation: tw 3.4s ease-in-out infinite alternate; }
+    .s2 { animation: tw 4.7s ease-in-out -1.5s infinite alternate; }
+    .s3 { animation: tw 5.8s ease-in-out -3.1s infinite alternate; }
+    .s4 { animation: tw 2.9s ease-in-out -0.8s infinite alternate; }
+
+    @keyframes tw {
+      0% { opacity: 0.2; }
+      100% { opacity: 1; }
+    }
+  </style>
+
+  <!-- 1. Base espacial -->
+  <rect width="2400" height="140" fill="url(#spaceBg)" />
+
+  <!-- 2. Nebulosas suaves -->
+  <ellipse cx="480" cy="60" rx="340" ry="75" fill="url(#nebulaWarm)" />
+  <ellipse cx="1150" cy="75" rx="460" ry="85" fill="url(#nebulaBlue)" />
+  <ellipse cx="1820" cy="65" rx="420" ry="80" fill="url(#nebulaViolet)" />
+
+  <!-- 3. Campo estelar completo (2400px, distintos tamanos y temperaturas de color) -->
+  <g>
+    <!-- Grupo 1 (blancas) -->
+    <g fill="#ffffff" class="s1">
+      <circle cx="85" cy="24" r="1.2" />
+      <circle cx="240" cy="96" r="1.5" />
+      <circle cx="430" cy="34" r="1.1" />
+      <circle cx="620" cy="112" r="1.4" />
+      <circle cx="810" cy="26" r="1.6" />
+      <circle cx="995" cy="84" r="1.2" />
+      <circle cx="1180" cy="22" r="1.5" />
+      <circle cx="1370" cy="108" r="1.3" />
+      <circle cx="1560" cy="36" r="1.5" />
+      <circle cx="1745" cy="94" r="1.1" />
+      <circle cx="1930" cy="28" r="1.6" />
+      <circle cx="2120" cy="104" r="1.2" />
+      <circle cx="2310" cy="42" r="1.4" />
+    </g>
+
+    <!-- Grupo 2 (azuladas) -->
+    <g fill="#cfe8ff" class="s2">
+      <circle cx="160" cy="72" r="1.1" />
+      <circle cx="350" cy="18" r="1.4" />
+      <circle cx="540" cy="64" r="1.2" />
+      <circle cx="725" cy="118" r="1.5" />
+      <circle cx="910" cy="46" r="1.1" />
+      <circle cx="1090" cy="102" r="1.6" />
+      <circle cx="1285" cy="38" r="1.2" />
+      <circle cx="1470" cy="82" r="1.4" />
+      <circle cx="1655" cy="18" r="1.2" />
+      <circle cx="1840" cy="116" r="1.5" />
+      <circle cx="2030" cy="54" r="1.1" />
+      <circle cx="2220" cy="22" r="1.4" />
+      <circle cx="2370" cy="92" r="1.1" />
+    </g>
+
+    <!-- Grupo 3 (doradas suaves) -->
+    <g fill="#ffe6b3" class="s3">
+      <circle cx="45" cy="110" r="1.3" />
+      <circle cx="290" cy="48" r="1.1" />
+      <circle cx="485" cy="92" r="1.5" />
+      <circle cx="675" cy="24" r="1.2" />
+      <circle cx="865" cy="78" r="1.4" />
+      <circle cx="1045" cy="16" r="1.1" />
+      <circle cx="1235" cy="114" r="1.5" />
+      <circle cx="1420" cy="48" r="1.2" />
+      <circle cx="1610" cy="98" r="1.4" />
+      <circle cx="1795" cy="34" r="1.1" />
+      <circle cx="1985" cy="86" r="1.5" />
+      <circle cx="2170" cy="46" r="1.2" />
+    </g>
+
+    <!-- Grupo 4 (micro estrellas de fondo) -->
+    <g fill="#e2eeff" class="s4">
+      <circle cx="125" cy="42" r="0.8" />
+      <circle cx="210" cy="122" r="0.9" />
+      <circle cx="395" cy="74" r="0.8" />
+      <circle cx="580" cy="30" r="0.9" />
+      <circle cx="765" cy="58" r="0.8" />
+      <circle cx="950" cy="120" r="0.9" />
+      <circle cx="1135" cy="52" r="0.8" />
+      <circle cx="1325" cy="88" r="0.9" />
+      <circle cx="1515" cy="20" r="0.8" />
+      <circle cx="1700" cy="64" r="0.9" />
+      <circle cx="1885" cy="122" r="0.8" />
+      <circle cx="2075" cy="32" r="0.9" />
+      <circle cx="2265" cy="76" r="0.8" />
+    </g>
+  </g>
+
+  <!-- 4. Estrellas fugaces ocasionales (suaves y cinematograficas) -->
+  <g opacity="0">
+    <animateTransform attributeName="transform" type="translate"
+      values="820,10; 1120,95; 1120,95" keyTimes="0; 0.08; 1" dur="14s" begin="-3s" repeatCount="indefinite" />
+    <animate attributeName="opacity"
+      values="0; 0.95; 0; 0" keyTimes="0; 0.03; 0.08; 1" dur="14s" begin="-3s" repeatCount="indefinite" />
+    <line x1="-45" y1="-13" x2="0" y2="0" stroke="url(#shootGrad)" stroke-width="1.5" stroke-linecap="round" />
+    <circle cx="0" cy="0" r="1.5" fill="#ffffff" />
+  </g>
+
+  <g opacity="0">
+    <animateTransform attributeName="transform" type="translate"
+      values="1520,12; 1790,88; 1790,88" keyTimes="0; 0.07; 1" dur="19s" begin="-10s" repeatCount="indefinite" />
+    <animate attributeName="opacity"
+      values="0; 0.85; 0; 0" keyTimes="0; 0.025; 0.07; 1" dur="19s" begin="-10s" repeatCount="indefinite" />
+    <line x1="-38" y1="-11" x2="0" y2="0" stroke="url(#shootGrad)" stroke-width="1.3" stroke-linecap="round" />
+    <circle cx="0" cy="0" r="1.3" fill="#ffe6b3" />
+  </g>
+</svg>

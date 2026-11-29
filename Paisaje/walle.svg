@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 129.4" width="400" height="130">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 80" width="380" height="80">
   <defs>
     <clipPath id="clip-path" transform="translate(-81.8 -924.4)">
       <circle cx="140.5" cy="978.2" r="4.3" fill="none"/>
@@ -18,34 +18,118 @@
   </defs>
 
   <style>
-    /* El grupo principal ya no tiene animacion de persecucion */
-    #Layer_2 { animation: vibrate 0.4s infinite alternate; }
-    
-    /* La cabeza mira hacia arriba y a la izquierda (hacia la Tierra) */
-    .head { transform-origin: 50% 100%; transform-box: fill-box; animation: lookUpLeft 6s ease-in-out infinite; }
-    #lefteyeball, #righteyeball { transform-origin: 50% 50%; transform-box: fill-box; animation: blink 4s infinite; }
-    #leftarm { transform-origin: 100% 0%; transform-box: fill-box; animation: armWave 3s ease-in-out infinite; }
-    #rightarm { transform-origin: 0% 0%; transform-box: fill-box; animation: armWave 4s ease-in-out infinite reverse; }
+    /* Ciclo de 14s: saludo alegre (18-44%) + tirón gravitacional del meteorito (60-79%) */
+    #Layer_2 {
+      transform-origin: 55% 60%;
+      transform-box: fill-box;
+      animation: walleLife 14s ease-in-out infinite;
+    }
+    #shadow {
+      transform-origin: 50% 50%;
+      transform-box: fill-box;
+      animation: shadowLife 14s ease-in-out infinite;
+    }
 
-    @keyframes vibrate {
-      0% { transform: translateY(0); }
-      100% { transform: translateY(-1.5px); }
+    /* Cabeza curiosa, alegre al saludar y sorprendida con el meteorito */
+    .head {
+      transform-origin: 55% 100%;
+      transform-box: fill-box;
+      animation: happyHead 14s ease-in-out infinite;
     }
-    @keyframes lookUpLeft {
+
+    #eyes {
+      transform-origin: 50% 50%;
+      transform-box: fill-box;
+      animation: happyEyes 14s ease-in-out infinite;
+    }
+    #lefteyeball, #righteyeball {
+      transform-origin: 50% 50%;
+      transform-box: fill-box;
+      animation: blink 5.2s infinite;
+    }
+
+    /* Brazo delantero: saluda y luego se agita en el aire por la gravedad */
+    #leftarm {
+      transform-origin: 94% 40%;
+      transform-box: fill-box;
+      animation: waveHello 14s ease-in-out infinite;
+    }
+
+    /* Brazo trasero: acompana el saludo y la gravedad */
+    #rightarm {
+      transform-origin: 92% 18%;
+      transform-box: fill-box;
+      animation: cheerArm 14s ease-in-out infinite;
+    }
+
+    @keyframes walleLife {
+      0%, 16%, 46%, 58%, 84%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+      /* Saltito feliz al saludar */
+      20% { transform: translate(0px, -2.5px) rotate(0deg); }
+      24% { transform: translate(0px, 0px) rotate(0deg); }
+      27% { transform: translate(0px, -1.5px) rotate(0deg); }
+      31% { transform: translate(0px, 0px) rotate(0deg); }
+      /* Fuerza gravitacional del meteorito: flota y gira un poco */
+      62% { transform: translate(-2px, -5px) rotate(-14deg); }
+      67% { transform: translate(-4px, -7.5px) rotate(-24deg); }
+      72% { transform: translate(-2px, -5px) rotate(13deg); }
+      76% { transform: translate(0px, -1.5px) rotate(-6deg); }
+      80% { transform: translate(0px, 0.6px) rotate(2deg); }
+    }
+
+    @keyframes shadowLife {
+      0%, 16%, 46%, 58%, 82%, 100% { transform: scaleX(1); opacity: 0.35; }
+      20% { transform: scaleX(0.88); opacity: 0.24; }
+      24% { transform: scaleX(1); opacity: 0.35; }
+      /* Sombra se achica mientras flota por la gravedad */
+      62% { transform: scaleX(0.75); opacity: 0.18; }
+      67% { transform: scaleX(0.62); opacity: 0.12; }
+      73% { transform: scaleX(0.78); opacity: 0.20; }
+      79% { transform: scaleX(1.04); opacity: 0.38; }
+    }
+
+    @keyframes happyHead {
       0%, 100% { transform: rotate(0deg) translate(0, 0); }
-      30%, 70% { transform: rotate(-8deg) translate(-3px, -3px); } /* Mira hacia arriba y a la izquierda */
+      10% { transform: rotate(-6deg) translate(-2px, -2px); }
+      22%, 40% { transform: rotate(4deg) translate(0px, -2.5px); }
+      52% { transform: rotate(10deg) translate(1px, -2px); } /* Mira venir el meteorito */
+      64%, 74% { transform: rotate(-10deg) translate(-2px, -3px); } /* Lo sigue con la vista */
+      88% { transform: rotate(-7deg) translate(-2px, -2px); }
     }
+
+    @keyframes happyEyes {
+      0%, 16%, 46%, 58%, 80%, 100% { transform: translateY(0px); }
+      22%, 40% { transform: translateY(-1.5px); }
+      62%, 74% { transform: translateY(-2px); }
+    }
+
     @keyframes blink {
-      0%, 94%, 100% { transform: scaleY(1); }
-      97% { transform: scaleY(0.1); }
+      0%, 88%, 94%, 100% { transform: scaleY(1); }
+      91% { transform: scaleY(0.1); }
     }
-    @keyframes armWave {
-      0%, 100% { transform: rotate(0deg); }
-      50% { transform: rotate(-8deg); }
+
+    @keyframes waveHello {
+      0%, 16%, 46%, 59%, 81%, 100% { transform: rotate(0deg); }
+      /* Saludo alegre */
+      21% { transform: rotate(38deg); }
+      26% { transform: rotate(22deg); }
+      31% { transform: rotate(42deg); }
+      36% { transform: rotate(22deg); }
+      41% { transform: rotate(36deg); }
+      /* Brazos arriba sorprendido por la gravedad */
+      63% { transform: rotate(44deg); }
+      68% { transform: rotate(26deg); }
+      73% { transform: rotate(40deg); }
+    }
+
+    @keyframes cheerArm {
+      0%, 17%, 46%, 60%, 80%, 100% { transform: rotate(0deg); }
+      24%, 38% { transform: rotate(18deg); }
+      64%, 74% { transform: rotate(30deg); }
     }
   </style>
 
-  <g id="walle-chase" transform="translate(0, -35)">
+  <g id="walle-chase" transform="translate(0, -34)">
   <g id="Layer_3" data-name="Layer 3">
     <ellipse id="shadow" cx="71.5" cy="100.4" rx="26.5" ry="3.6" fill="#394848" opacity="0.35"/>
   </g>

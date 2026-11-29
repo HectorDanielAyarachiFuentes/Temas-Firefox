@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 84" width="480" height="84">
+  <defs>
+    <!-- Halo plateado sutil de la Luna -->
+    <radialGradient id="moonHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="45%" stop-color="#e2e8f0" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Esfera lunar 3D (luz desde el Sol a la izquierda, sombra a la derecha) -->
+    <radialGradient id="moonSurface" cx="28%" cy="35%" r="72%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="50%" stop-color="#cbd5e1" />
+      <stop offset="82%" stop-color="#64748b" />
+      <stop offset="100%" stop-color="#334155" />
+    </radialGradient>
+  </defs>
+
+  <!--
+    Canvas 480x84 alineado "center top":
+    El centro (240) coincide con la Tierra; ubicamos la Luna en x~110 (130px mas cerca del Sol),
+    en la zona libre del cielo entre el Sol y la Tierra, con orbita eliptica suave.
+  -->
+  <g>
+    <animateMotion
+      path="M 88,44 A 24,14 -10 1,1 136,36 A 24,14 -10 1,1 88,44 Z"
+      dur="14s" repeatCount="indefinite" />
+
+    <g>
+      <animateTransform attributeName="transform" type="scale"
+        values="0.96; 0.84; 0.96; 1.12; 0.96"
+        keyTimes="0; 0.25; 0.5; 0.75; 1"
+        dur="14s" repeatCount="indefinite" />
+
+      <circle cx="0" cy="0" r="12" fill="url(#moonHalo)" />
+      <circle cx="0" cy="0" r="7" fill="url(#moonSurface)" />
+
+      <!-- Crateres con relieve sutil -->
+      <circle cx="-2.1" cy="-1.6" r="1.8" fill="#94a3b8" opacity="0.55" />
+      <circle cx="2.1" cy="1.5" r="1.4" fill="#64748b" opacity="0.6" />
+      <circle cx="-1.1" cy="2.6" r="0.95" fill="#94a3b8" opacity="0.5" />
+      <circle cx="1.5" cy="-2.4" r="0.85" fill="#94a3b8" opacity="0.45" />
+    </g>
+  </g>
+</svg>

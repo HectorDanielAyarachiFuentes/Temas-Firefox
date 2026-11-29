@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "version": "1.0",
+  "version": "1.1",
   "name": "Wall-E y la Tierra",
-  "description": "Tema de Wall-E mirando a la Tierra",
+  "description": "Tema de Wall-E mirando a la Tierra, con el Sol, la Luna y un cielo estrellado animado.",
   "browser_specific_settings": {
     "gecko": {
       "id": "walle-theme@ramoncito.com"
@@ -10,24 +10,73 @@
   },
   "theme": {
     "images": {
-      "theme_frame": "walle.svg",
-      "additional_backgrounds": [ "tierra.svg" ]
+      "theme_frame": "empty.svg",
+      "additional_backgrounds": [
+        "meteorito.svg",
+        "walle.svg",
+        "luna.svg",
+        "tierra.svg",
+        "sol.svg",
+        "estrellas.svg"
+      ]
     },
     "properties": {
-      "theme_frame_alignment": "right bottom",
-      "theme_frame_repeat": "no-repeat",
-      "additional_backgrounds_alignment": [ "left bottom" ],
-      "additional_backgrounds_tiling": [ "no-repeat" ]
+      "additional_backgrounds_alignment": [
+        "right top",
+        "right top",
+        "center top",
+        "center top",
+        "left top",
+        "center top"
+      ],
+      "additional_backgrounds_tiling": [
+        "no-repeat",
+        "no-repeat",
+        "no-repeat",
+        "no-repeat",
+        "no-repeat",
+        "no-repeat"
+      ]
     },
     "colors": {
-      "frame": "#1B2230",
-      "tab_background_text": "#ffffff",
+      "frame": "#141B29",
+      "frame_inactive": "#0E131E",
+      "tab_background_text": "#b8c4d9",
+      "tab_text": "#ffffff",
+      "tab_selected": "rgba(244, 145, 35, 0.16)",
+      "tab_line": "#f49123",
+      "tab_loading": "#38bdf8",
+      "tab_background_separator": "rgba(244, 145, 35, 0.25)",
       "toolbar": "transparent",
-      "toolbar_field": "rgba(0, 0, 0, 0.3)",
+      "toolbar_text": "#eef3fc",
+      "bookmark_text": "#eef3fc",
+      "toolbar_top_separator": "transparent",
+      "toolbar_bottom_separator": "rgba(244, 145, 35, 0.35)",
+      "toolbar_field": "rgba(8, 12, 22, 0.48)",
       "toolbar_field_text": "#ffffff",
-      "toolbar_text": "#ffffff",
-      "bookmark_text": "#ffffff",
-      "tab_line": "#f49123"
+      "toolbar_field_border": "rgba(244, 145, 35, 0.28)",
+      "toolbar_field_focus": "rgba(12, 18, 32, 0.9)",
+      "toolbar_field_text_focus": "#ffffff",
+      "toolbar_field_border_focus": "#f49123",
+      "toolbar_field_highlight": "rgba(244, 145, 35, 0.32)",
+      "toolbar_field_highlight_text": "#ffffff",
+      "icons": "#dce6f7",
+      "icons_attention": "#f49123",
+      "button_background_hover": "rgba(244, 145, 35, 0.2)",
+      "button_background_active": "rgba(244, 145, 35, 0.32)",
+      "popup": "#131A28",
+      "popup_text": "#eef3fc",
+      "popup_border": "rgba(244, 145, 35, 0.45)",
+      "popup_highlight": "rgba(244, 145, 35, 0.24)",
+      "popup_highlight_text": "#ffffff",
+      "sidebar": "#111724",
+      "sidebar_text": "#e2eaf7",
+      "sidebar_border": "rgba(244, 145, 35, 0.3)",
+      "sidebar_highlight": "rgba(244, 145, 35, 0.22)",
+      "sidebar_highlight_text": "#ffffff",
+      "ntp_background": "#141B29",
+      "ntp_text": "#eef3fc",
+      "ntp_card_background": "#1D2638"
     }
   }
 }

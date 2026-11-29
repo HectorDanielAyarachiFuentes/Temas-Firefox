@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 110" width="2000" height="110">
+  <defs>
+    <!-- Gradientes del meteorito (sin filtros blur, 100% liviano) -->
+    <linearGradient id="meteorTail" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#fff9db" stop-opacity="0.96" />
+      <stop offset="25%" stop-color="#ff9800" stop-opacity="0.75" />
+      <stop offset="65%" stop-color="#ff4500" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#ff4500" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="meteorGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffde7" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#ff9800" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#ff3d00" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="meteorRock" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#b5aba0" />
+      <stop offset="55%" stop-color="#6b5e53" />
+      <stop offset="100%" stop-color="#2c2420" />
+    </radialGradient>
+  </defs>
+
+  <style>
+    /*
+      Alineado "right top" igual que walle.svg (width=380, Wall-E en x~72 => a 308px del borde derecho):
+      En este canvas de 2000px, Wall-E esta exactamente en x=1692.
+      El meteorito entra desde fuera de pantalla (x=2090), pasa rasante por Wall-E en 66% (x=1692, y=18)
+      y sigue cruzando toda la barra hasta salir suave lejos por la izquierda.
+    */
+    #meteor-pass {
+      animation: meteorFly 14s linear infinite;
+    }
+    #meteor-rock-spin {
+      transform-origin: 0px 0px;
+      animation: rockSpin 1.6s linear infinite;
+    }
+
+    @keyframes meteorFly {
+      0%, 56% { transform: translate(2090px, -24px) rotate(-8deg); opacity: 0; }
+      58% { transform: translate(2020px, -14px) rotate(-8deg); opacity: 1; }
+      66% { transform: translate(1692px, 18px) rotate(-8deg); opacity: 1; }
+      78% { transform: translate(1180px, 72px) rotate(-8deg); opacity: 0.95; }
+      86% { transform: translate(840px, 108px) rotate(-8deg); opacity: 0; }
+      100% { transform: translate(840px, 108px) rotate(-8deg); opacity: 0; }
+    }
+
+    @keyframes rockSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+  </style>
+
+  <!-- Meteorito con cola de fuego larga y chispas -->
+  <g id="meteor-pass">
+    <!-- Cola de fuego/plasma -->
+    <polygon points="-2,-5 82,-0.8 82,0.8 -2,5" fill="url(#meteorTail)" />
+    <ellipse cx="18" cy="0" rx="22" ry="5" fill="url(#meteorTail)" opacity="0.55" />
+    <!-- Chispitas detras del meteorito -->
+    <circle cx="24" cy="-3.5" r="1" fill="#ffe082" opacity="0.85" />
+    <circle cx="38" cy="2.8" r="0.9" fill="#ffab40" opacity="0.75" />
+    <circle cx="54" cy="-1.8" r="0.8" fill="#ff7043" opacity="0.65" />
+    <!-- Halo ardiente -->
+    <circle cx="0" cy="0" r="10.5" fill="url(#meteorGlow)" />
+    <!-- Roca irregular girando -->
+    <g id="meteor-rock-spin">
+      <polygon points="-5.8,-2.2 -2.2,-5.5 3.6,-4.4 5.6,0.5 2.9,5.2 -3.2,4.7" fill="url(#meteorRock)" />
+      <circle cx="-1.6" cy="-1.2" r="1.5" fill="#3e342e" opacity="0.7" />
+      <circle cx="2.1" cy="1.7" r="1.2" fill="#3e342e" opacity="0.65" />
+      <circle cx="-2.3" cy="2.1" r="0.85" fill="#d7ccc8" opacity="0.45" />
+    </g>
+  </g>
+</svg>
